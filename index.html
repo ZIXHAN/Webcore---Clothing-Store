@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>WEBCORE</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+</head>
+
+
+<body>
+
+<!-- Background particles -->
+<canvas id="particles"></canvas>
+
+
+<!-- Navigation -->
+
+<nav>
+
+<div class="logo">WEBCORE</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#products">New Drops</a></li>
+<li><a href="#products">T-Shirts</a></li>
+<li><a href="#products">Hoodies</a></li>
+<li><a href="#products">Pants</a></li>
+<li><a href="#products">Accessories</a></li>
+</ul>
+
+<div class="cart">
+🛒 <span id="cart-count">0</span>
+</div>
+
+</nav>
+
+
+<!-- Hero Section -->
+
+<section class="hero" id="home">
+
+<div class="mouse-light"></div>
+
+<!-- moving background text -->
+<div class="hero-motion-text">
+<span>WEBCORE</span>
+<span>WEBCORE</span>
+<span>WEBCORE</span>
+</div>
+
+<h1>WEBCORE</h1>
+<p>Dark Spider Streetwear</p>
+
+<button class="shop-btn" onclick="scrollToProducts()">SHOP NOW</button>
+
+</section>
+
+
+<!-- Products Section -->
+
+<section class="products" id="products">
+
+<h2>NEW DROP</h2>
+
+<div class="product-grid" id="product-grid"></div>
+
+</section>
+
+
+<!-- Cart Panel -->
+
+<div class="cart-panel" id="cart-panel">
+
+<h3>Your Cart</h3>
+
+<ul id="cart-items"></ul>
+
+<p class="total">
+Total: ₹<span id="total">0</span>
+</p>
+
+<button class="checkout">Checkout</button>
+
+</div>
+
+
+<!-- Footer -->
+
+<footer class="footer" id="contact">
+
+<h2>Contact WEBCORE</h2>
+
+<p>Email: webcorestreetwear@gmail.com</p>
+
+<div class="social">
+
+<a href="#">Instagram</a>
+<a href="#">TikTok</a>
+<a href="#">YouTube</a>
+<a href="#">Twitter</a>
+
+</div>
+
+<p class="copyright">
+© 2026 WEBCORE Streetwear
+</p>
+
+</footer>
+
+
+<!-- JavaScript -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
